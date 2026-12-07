@@ -1,4 +1,5 @@
-<h2>
+<h2>Importance of Safety Diploma Training in Cuddalore for Industrial Careers
+
 <a href="career-opportunities-safety-diploma-nagapattinam.html">
 Career Opportunities After Completing Safety Diploma Training in Nagapattinam
 </a>
